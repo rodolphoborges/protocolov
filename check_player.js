@@ -1,8 +1,4 @@
-const { createClient } = require('@supabase/supabase-js');
-
-const url = 'https://jneuumdktavwzdwvcuhf.supabase.co';
-const key = '***REMOVIDO***';
-const supabase = createClient(url, key);
+const { oraculo: supabase } = require('./db');
 
 const matchId = '2c7944be-f3c4-4429-a0fa-8d3604acd7a7';
 const playerTag = 'DefeitoDeFábrica#ZzZ';

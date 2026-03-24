@@ -1,9 +1,5 @@
+const { oraculo: supabase } = require('./db');
 const { analyzeMatch } = require('./oraculo');
-const { createClient } = require('@supabase/supabase-js');
-
-const url = 'https://jneuumdktavwzdwvcuhf.supabase.co';
-const key = '***REMOVIDO***';
-const supabase = createClient(url, key);
 
 async function migrate() {
     console.log('--- STARTING FORCE GLOBAL MIGRATION (v2) ---');

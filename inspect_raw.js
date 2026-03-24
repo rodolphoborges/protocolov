@@ -1,8 +1,4 @@
-const { createClient } = require('@supabase/supabase-js');
-
-const url = 'https://jneuumdktavwzdwvcuhf.supabase.co';
-const key = '***REMOVIDO***';
-const supabase = createClient(url, key);
+const { oraculo: supabase } = require('./db');
 
 async function inspect() {
     const { data, error } = await supabase

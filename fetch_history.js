@@ -1,4 +1,7 @@
-const henrikApiKey = '***REMOVIDO***';
+require('dotenv').config();
+const { oraculo: supabase } = require('./db');
+const henrikApiKey = process.env.HENRIK_API_KEY;
+
 const name = 'Guxxtavo';
 const tag = 'easy';
 const region = 'br';

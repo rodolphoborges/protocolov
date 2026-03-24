@@ -1,4 +1,5 @@
-const henrikApiKey = '***REMOVIDO***';
+require('dotenv').config();
+const henrikApiKey = process.env.HENRIK_API_KEY;
 const matchId = '2c7944be-f3c4-4429-a0fa-8d3604acd7a7';
 
 async function inspectV2() {
