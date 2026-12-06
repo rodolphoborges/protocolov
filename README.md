@@ -28,7 +28,7 @@ Para compreender os detalhes da infraestrutura global (Filas, Banco de Dados e M
 
 ## Portal Tatico Oficial ([protocolov.com](https://protocolov.com))
 
-O painel publico e de debriefing do clã e servido estaticamente a partir de [docs/](file:///c:/Users/rodolpho/Desktop/protocolov/docs/) via GitHub Pages:
+O painel publico e de debriefing do clã e servido estaticamente a partir de [docs/](./docs/) via GitHub Pages:
 
 - **Dashboard Principal (`docs/index.html`)**: Visao tatica dos esquadroes de elite (Unidade Alpha, Unidade Ômega e Deposito de Torretas), cards de agentes com elo atual e pico historico, radar de **Ultimas Operacoes** conjuntas (2+ agentes) com placares orientados ao cla (`ourScore - enemyScore`), badges de formacao (`DUO`, `TRIO`, `5-STACK`) e integracao direta com Tracker.gg.
 - **Sala de Treino / Mata-Mata (`docs/treino.html`)**: Leaderboard individual de Deathmatch com abas **Semanal** (reseta as segundas-feiras), **Mensal** (reseta no dia 1 de cada mes) e **Geral**, destacando o MVP com efeitos visuais taticos e lista de desafiantes.
