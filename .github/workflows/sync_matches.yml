@@ -1,8 +1,6 @@
 name: Protocolo V Sync (Radar)
 
 on:
-  schedule:
-    - cron: '15,45 * * * *' # Alterna a cada 15 min com update.yml (:00 e :30)
   workflow_dispatch: # Permite rodar manualmente
 
 jobs:
