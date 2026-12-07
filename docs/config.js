@@ -8,7 +8,7 @@ window.ProtocolConfig = {
     // Ligações à Base de Dados (Apenas Chaves Públicas/Anon)
     supabase: {
         url: 'https://gzbzfmvgwfvzjqurowku.supabase.co',
-        anonKey: 'sb_publishable_EBbK4nq9kpV0VNFmOzFEqQ_2mooasVD'
+        anonKey: 'sb_publishable_gphRq68dMGKQp9acO7s_uQ_dv7oERJz'
     },
     // Configurações do Oráculo V (Microserviço de Análise)
     oraculo: {
